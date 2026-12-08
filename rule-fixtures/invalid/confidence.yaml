@@ -1,0 +1,8 @@
+rules:
+  - id: invalid-confidence
+    description: Invalid confidence fixture.
+    regex: 'VALUE=(.+)'
+    severity: high
+    confidence: certain
+    tags: []
+    allowlist: {}

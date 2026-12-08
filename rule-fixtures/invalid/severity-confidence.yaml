@@ -1,8 +1,8 @@
 rules:
   - id: invalid-levels
-    description: Invalid levels.
+    description: Invalid severity fixture.
     regex: 'VALUE=(.+)'
     severity: urgent
-    confidence: certain
+    confidence: high
     tags: []
     allowlist: {}
