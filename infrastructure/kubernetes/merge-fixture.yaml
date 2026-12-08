@@ -1,0 +1,4 @@
+apiVersion: v1
+kind: ConfigMap
+data:
+  API_KEY: "CYART_TEST_ONLY_MERGE_BASE_3M7R9K2P"
