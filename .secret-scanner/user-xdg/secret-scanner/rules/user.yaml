@@ -5,7 +5,7 @@ rules:
     name: User API Key
     description: User override; project should take precedence.
     regex: |-
-      (?i)\b(?:[A-Z0-9]+[_-])?(?:api[_-]?key|client[_-]?secret|secret[_-]?key|access[_-]?token|auth[_-]?token|token)\b\s*["']?\s*(?:"([^"\r\n]{8,})"|'([^'\r\n]{8,})'|([^\s,;#}]{8,}))
+      (?i)\b(?:[A-Z0-9]+[_-])?(?:api[_-]?key|client[_-]?secret|secret[_-]?key|access[_-]?token|auth[_-]?token|token)\b\s*["']?\s*[:=]\s*(?:"([^"\r\n]{8,})"|'([^'\r\n]{8,})'|([^\s,;#}]{8,}))
     keywords: [api_key, token]
     severity: medium
     confidence: low

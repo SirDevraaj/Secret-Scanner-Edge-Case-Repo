@@ -5,7 +5,7 @@ rules:
     name: Project API Key
     description: Project layer generic assignment override.
     regex: |-
-      (?i)\b(?:[A-Z0-9]+[_-])?(?:api[_-]?key|client[_-]?secret|secret[_-]?key|access[_-]?token|auth[_-]?token|token)\b\s*["']?\s*(?:"([^"\r\n]{8,})"|'([^'\r\n]{8,})'|([^\s,;#}]{8,}))
+      (?i)\b(?:[A-Z0-9]+[_-])?(?:api[_-]?key|client[_-]?secret|secret[_-]?key|access[_-]?token|auth[_-]?token|token)\b\s*["']?\s*[:=]\s*(?:"([^"\r\n]{8,})"|'([^'\r\n]{8,})'|([^\s,;#}]{8,}))
     keywords: [api_key, api-key, client_secret, secret_key, access_token, auth_token, token]
     severity: critical
     confidence: high
