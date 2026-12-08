@@ -1,0 +1,6 @@
+{
+  "service": {
+    "name": "inventory-api",
+    "retries": 3
+  }
+}

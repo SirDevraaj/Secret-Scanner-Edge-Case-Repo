@@ -1,0 +1,1 @@
+CREATE TABLE inventory_items (id INTEGER PRIMARY KEY, label TEXT NOT NULL);
