@@ -1,3 +1,8 @@
 service:
   name: inventory-api
-  retries: 3
+credentials:
+  cloud:
+    access_key_id: "AKIAZZZZZZZZZZZZZZZZ" # SCN:DET-006
+    secret_access_key: "CYARTTESTONLY0000000000000000000000000000" # SCN:DET-007
+  database:
+    password: "CYART_TEST_ONLY_YAML_PASS_5J8N2R4V" # SCN:FMT-008

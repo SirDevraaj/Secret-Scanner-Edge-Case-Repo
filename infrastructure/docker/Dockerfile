@@ -1,3 +1,2 @@
 FROM python:3.12-slim
-WORKDIR /srv/inventory
-COPY src/python/ ./src/
+ENV API_KEY="CYART_TEST_ONLY_DOCKER_KEY_9M3R6K2P" # SCN:FMT-013

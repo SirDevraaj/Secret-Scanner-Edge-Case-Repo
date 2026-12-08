@@ -1,6 +1,6 @@
 {
-  "service": {
-    "name": "inventory-api",
-    "retries": 3
-  }
+  "auth": {
+    "token": "CYART_TEST_ONLY_JSON_TOKEN_8M3R6K2P"
+  },
+  "fixture_scenario": "FMT-009"
 }

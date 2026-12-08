@@ -1,0 +1,5 @@
+services:
+  api:
+    image: inventory-api:dev
+    environment:
+      API_TOKEN: "CYART_TEST_ONLY_COMPOSE_TOKEN_2K7M4R9P" # SCN:FMT-014

@@ -1,0 +1,2 @@
+notifications:
+  endpoint: "https://hooks.example.invalid/services/CYART_TEST_ONLY/fixture/notify" # SCN:YAML-001
