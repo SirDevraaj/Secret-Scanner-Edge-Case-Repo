@@ -1,0 +1,22 @@
+name: User fixture rules
+version: 1
+rules:
+  - id: api-key
+    name: User API Key
+    description: User override; project should take precedence.
+    regex: |-
+      (?i)\b(?:[A-Z0-9]+[_-])?(?:api[_-]?key|client[_-]?secret|secret[_-]?key|access[_-]?token|auth[_-]?token|token)\b\s*["']?\s*(?:"([^"\r\n]{8,})"|'([^'\r\n]{8,})'|([^\s,;#}]{8,}))
+    keywords: [api_key, token]
+    severity: medium
+    confidence: low
+    tags: [user-layer]
+    allowlist: {}
+  - id: user-lane-token
+    name: User Lane Token
+    description: User layer custom rule.
+    regex: '\bUSER_LANE_TOKEN=([A-Za-z0-9_-]{16,})'
+    keywords: [USER_LANE_TOKEN]
+    severity: medium
+    confidence: medium
+    tags: [user, fixture]
+    allowlist: {}

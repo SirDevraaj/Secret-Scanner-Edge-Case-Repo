@@ -1,0 +1,3 @@
+rules:
+  - id: missing-required-fields
+    regex: 'TOKEN=.+ '

@@ -1,0 +1,39 @@
+name: Project custom rules
+version: 1
+rules:
+  - id: cyart-webhook-url
+    name: Synthetic Webhook URL
+    description: Matches only non-routable example.invalid fixture URLs.
+    regex: '(https://hooks\.example\.invalid/services/[A-Za-z0-9/_-]{8,})'
+    keywords: [hooks.example.invalid]
+    severity: high
+    confidence: high
+    tags: [webhook, fixture]
+    allowlist: {}
+  - id: no-prefilter-probe
+    name: No Prefilter Probe
+    description: Runs without keyword prefilter.
+    regex: '\bNO_PREFILTER_VALUE=([A-Za-z0-9_-]{16,})'
+    severity: medium
+    confidence: medium
+    tags: [rule-engine, fixture]
+    allowlist: {}
+  - id: disabled-probe
+    name: Disabled Probe
+    description: Disabled by project config.
+    regex: '\bDISABLED_VALUE=([A-Za-z0-9_-]{16,})'
+    keywords: [DISABLED_VALUE]
+    severity: medium
+    confidence: medium
+    tags: [disabled, fixture]
+    allowlist: {}
+  - id: cyart-session-token
+    name: CyArt Session Token
+    description: Metadata propagation probe.
+    regex: |-
+      \bCYART_SESSION_TOKEN\s*[:=]\s*["']?([A-Za-z0-9_-]{16,})
+    keywords: [CYART_SESSION_TOKEN]
+    severity: high
+    confidence: high
+    tags: [session, project, fixture]
+    allowlist: {}

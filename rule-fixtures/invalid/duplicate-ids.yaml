@@ -1,0 +1,15 @@
+rules:
+  - id: repeated-rule
+    description: First.
+    regex: 'FIRST=(.+)'
+    severity: medium
+    confidence: medium
+    tags: []
+    allowlist: {}
+  - id: repeated-rule
+    description: Second.
+    regex: 'SECOND=(.+)'
+    severity: medium
+    confidence: medium
+    tags: []
+    allowlist: {}

@@ -1,0 +1,8 @@
+rules:
+  - id: invalid-expression
+    description: Invalid regex.
+    regex: '(['
+    severity: high
+    confidence: high
+    tags: []
+    allowlist: {}

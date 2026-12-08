@@ -1,0 +1,8 @@
+rules:
+  - id: invalid-levels
+    description: Invalid levels.
+    regex: 'VALUE=(.+)'
+    severity: urgent
+    confidence: certain
+    tags: []
+    allowlist: {}

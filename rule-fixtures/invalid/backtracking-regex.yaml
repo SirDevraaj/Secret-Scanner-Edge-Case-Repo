@@ -1,0 +1,8 @@
+rules:
+  - id: unsafe-backtracking
+    description: Nested repeat rejected.
+    regex: '(a+)'
+    severity: medium
+    confidence: low
+    tags: []
+    allowlist: {}

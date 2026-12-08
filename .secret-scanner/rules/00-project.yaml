@@ -1,0 +1,23 @@
+name: Project override rules
+version: 1
+rules:
+  - id: api-key
+    name: Project API Key
+    description: Project layer generic assignment override.
+    regex: |-
+      (?i)\b(?:[A-Z0-9]+[_-])?(?:api[_-]?key|client[_-]?secret|secret[_-]?key|access[_-]?token|auth[_-]?token|token)\b\s*["']?\s*(?:"([^"\r\n]{8,})"|'([^'\r\n]{8,})'|([^\s,;#}]{8,}))
+    keywords: [api_key, api-key, client_secret, secret_key, access_token, auth_token, token]
+    severity: critical
+    confidence: high
+    tags: [project, credential, override]
+    allowlist: {}
+  - id: project-overlap
+    name: Overlap Probe
+    description: Deliberate overlapping match for dedup metadata.
+    regex: |-
+      (?i)\bAPI_KEY\s*[=:]\s*["']([^"']{8,})["']
+    keywords: [api_key]
+    severity: low
+    confidence: low
+    tags: [overlap, project]
+    allowlist: {}
