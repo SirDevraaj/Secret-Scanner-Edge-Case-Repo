@@ -1,1 +1,1 @@
-export interface HealthResponse { service: string; status: "ok"; }
+export const AUTH_TOKEN: string = "CYART_TEST_ONLY_TS_AUTH_4N8R2K6M"; // SCN:FMT-004

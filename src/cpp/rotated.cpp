@@ -1,0 +1,1 @@
+std::string api_key = "CYART_TEST_ONLY_CPP_ROTATE_V1_7K3N8P2M"; // SCN:GIT-001

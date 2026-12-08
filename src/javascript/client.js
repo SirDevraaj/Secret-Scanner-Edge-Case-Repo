@@ -1,1 +1,2 @@
-export function serviceName() { return "inventory-web"; }
+export const GITHUB_TOKEN = "ghp_CYARTTESTONLY0000000000000000000000"; // SCN:DET-002
+export const SLACK_TOKEN = "xoxb-CYARTTESTONLY-000000000000"; // SCN:DET-003

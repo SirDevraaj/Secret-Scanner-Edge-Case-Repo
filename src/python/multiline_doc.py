@@ -1,0 +1,3 @@
+example = """
+API_KEY = "CYART_TEST_ONLY_DOCSTRING_8K2M5R7P" # SCN:DET-004
+"""
