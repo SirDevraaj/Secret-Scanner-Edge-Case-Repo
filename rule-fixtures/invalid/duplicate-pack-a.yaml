@@ -1,0 +1,8 @@
+rules:
+  - id: same-layer-rule
+    description: First pack duplicate fixture.
+    regex: 'FIRST=(.+)'
+    severity: medium
+    confidence: medium
+    tags: []
+    allowlist: {}

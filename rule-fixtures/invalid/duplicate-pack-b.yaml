@@ -1,0 +1,8 @@
+rules:
+  - id: same-layer-rule
+    description: Second pack duplicate fixture.
+    regex: 'SECOND=(.+)'
+    severity: medium
+    confidence: medium
+    tags: []
+    allowlist: {}
