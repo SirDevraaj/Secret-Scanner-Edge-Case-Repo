@@ -26,7 +26,7 @@ For the staged run, a synthetic assignment was staged while the working file was
 
 All final CLI modes completed with `status: complete` and zero operational warnings. The combined scan deduplicated current findings against history. The staged-only value was reported with `source: staged` and `status: staged`.
 
-Final scan statistics: 92 working-tree files considered, one binary and one over-limit file skipped; 119 history blobs read, one binary and one over-limit history blob skipped. The history and full runs scanned all local refs.
+Final scan statistics: 93 working-tree files considered; one binary and one over-limit file skipped. The history and full runs scanned all local refs; detailed blob and regex counters are in the generated JSON reports.
 
 ## Scenario comparison
 
@@ -56,4 +56,4 @@ The inspected CLI implements console and JSON output only. SARIF, HTML and CSV a
 
 ## Repository integrity
 
-The test repository is a local Git repository with no remote. Its `main` working tree is clean after each staged probe. The original Secret-Scanner checkout was not edited by this task; pre-existing user changes observed before construction remain untouched.
+The test repository is a local Git repository with 24 commits, 3 local branches, 1 tag, and no remote. Its `main` working tree is clean after each staged probe. The original Secret-Scanner checkout was not edited by this task; pre-existing user changes observed before construction remain untouched.
