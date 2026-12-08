@@ -13,7 +13,8 @@ rules:
   - id: no-prefilter-probe
     name: No Prefilter Probe
     description: Runs without keyword prefilter.
-    regex: '\bNO_PREFILTER_VALUE\s*=\s*["']?([A-Za-z0-9_-]{16,})'
+    regex: |-
+      \bNO_PREFILTER_VALUE\s*=\s*["']?([A-Za-z0-9_-]{16,})
     severity: medium
     confidence: medium
     tags: [rule-engine, fixture]
